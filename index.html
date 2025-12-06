@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>AI Study Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<button onclick="toggleDark()" class="dark-btn">🌓</button>
+
+
+<div class="container">
+<h1>AI Study Assistant</h1>
+
+
+<input id="userid" type="hidden">
+
+
+<h2>Upload PDF</h2>
+<input type="file" id="pdfFile">
+<button onclick="uploadPDF()">Upload & Summarize</button>
+<p id="pdfSummary"></p>
+
+
+<h2>Summarize Notes</h2>
+<textarea id="notes"></textarea>
+<button onclick="summarize()">Summarize</button>
+<p id="summary"></p>
+
+
+<h2>Ask a Question</h2>
+<input id="question" placeholder="Your question">
+<textarea id="context"></textarea>
+<button onclick="askQuestion()">Get Answer</button>
+<p id="answer"></p>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
